@@ -2,3 +2,5 @@
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
 * @justworkshr/security
+
+.github/ @justworkshr/security @justworkshr/infra @justworkshr/dev-ex
